@@ -1,0 +1,12 @@
+
+{
+  "botName": "AfeDev Bot",
+  "botVersion": "1.0.0",
+  "defaultPrefix": "/",
+  "embedColor": "#5865F2",
+"owners": [1424781002752000134],
+  "supportServer": "https://discord.gg/zHD2gDA8",
+  "developer": "AfeDev",
+  "github": "https://github.com/AfeDev",
+  "youtube": "@afeyim"
+}

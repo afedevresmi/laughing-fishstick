@@ -1,0 +1,33 @@
+# AfeDev Discord Bot - GitIgnore
+# GitHub: https://github.com/AfeDev
+
+# Dependencies
+node_modules/
+
+# Environment Variables
+.env
+
+# Logs
+*.log
+logs/
+
+# Data
+data/*.json
+!data/.gitkeep
+
+# OS Files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Replit
+.replit
+replit.nix
+.DS_Store
+data/
+logs/
